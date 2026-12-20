@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python Voice Assistant</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div>
+        <h1>Voice Assistant</h1>
+        <p class="subtitle">Rule-based &amp; fuzzy-matching Python assistant</p>
+      </div>
+      <span class="status-badge" id="statusBadge">Ready</span>
+    </header>
+
+    <!-- Quick-command buttons for one-click testing -->
+    <section class="quick-actions" aria-label="Quick commands">
+      <button type="button" class="chip" data-cmd="what time is it">Time</button>
+      <button type="button" class="chip" data-cmd="what is the date today">Date</button>
+      <button type="button" class="chip" data-cmd="what is the weather">Weather</button>
+      <button type="button" class="chip" data-cmd="read my notes">My Notes</button>
+      <button type="button" class="chip" data-cmd="list my reminders">Reminders</button>
+      <button type="button" class="chip" data-cmd="tell me a joke">Joke</button>
+    </section>
+
+    <!-- Chat / conversation history -->
+    <section class="chat-box" id="chatBox" aria-live="polite">
+      <div class="message assistant">
+        <strong>Assistant:</strong> Hello! Type a command below or click a quick button.
+      </div>
+    </section>
+
+    <!-- Input form -->
+    <form class="input-bar" id="commandForm">
+      <input
+        type="text"
+        id="commandInput"
+        placeholder="Ask something (e.g. 'weather in Tokyo', 'take a note buy milk')..."
+        autocomplete="off"
+        required
+      />
+      <button type="button" id="micBtn" class="btn-secondary" title="Speak using browser mic">
+        Mic
+      </button>
+      <button type="submit" class="btn-primary">Send</button>
+    </form>
+  </main>
+
+  <script>
+    const chatBox = document.getElementById("chatBox");
+    const commandForm = document.getElementById("commandForm");
+    const commandInput = document.getElementById("commandInput");
+    const micBtn = document.getElementById("micBtn");
+    const statusBadge = document.getElementById("statusBadge");
+
+    // Append a user or assistant message bubble to the chat box
+    function addMessage(sender, text) {
+      const div = document.createElement("div");
+      div.className = `message ${sender}`;
+      const label = sender === "user" ? "You" : "Assistant";
+      div.innerHTML = `<strong>${label}:</strong> `;
+      div.appendChild(document.createTextNode(text));
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    // Optional browser text-to-speech so replies can also be heard in the browser
+    function speakInBrowser(text) {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        window.speechSynthesis.speak(utterance);
+      }
+    }
+
+    // Send a command to the Python backend (/api/command)
+    async function sendCommand(command) {
+      const trimmed = command.trim();
+      if (!trimmed) return;
+
+      addMessage("user", trimmed);
+      commandInput.value = "";
+      statusBadge.textContent = "Thinking...";
+
+      try {
+        const response = await fetch("/api/command", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ command: trimmed }),
+        });
+
+        const data = await response.json();
+        addMessage("assistant", data.reply);
+        speakInBrowser(data.reply);
+        statusBadge.textContent = data.should_continue ? "Ready" : "Stopped";
+      } catch (err) {
+        addMessage("assistant", "Could not reach the Python server.");
+        statusBadge.textContent = "Error";
+      }
+    }
+
+    commandForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      sendCommand(commandInput.value);
+    });
+
+    // Quick-action chips
+    document.querySelectorAll(".chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        sendCommand(btn.dataset.cmd);
+      });
+    });
+
+    // Use the Python backend's SpeechRecognition + PyAudio microphone listener
+    micBtn.addEventListener("click", async () => {
+      micBtn.disabled = true;
+      statusBadge.textContent = "Listening...";
+
+      try {
+        const response = await fetch("/api/listen", { method: "POST" });
+        const data = await response.json();
+
+        if (data.heard) {
+          addMessage("user", data.heard);
+        }
+        addMessage("assistant", data.reply);
+        speakInBrowser(data.reply);
+        statusBadge.textContent = data.should_continue ? "Ready" : "Stopped";
+      } catch (err) {
+        addMessage("assistant", "Could not reach the Python server.");
+        statusBadge.textContent = "Error";
+      } finally {
+        micBtn.disabled = false;
+      }
+    });
+
+    // Poll every 3 seconds for any due reminders stored in SQLite
+    setInterval(async () => {
+      try {
+        const resp = await fetch("/api/due_reminders");
+        const data = await resp.json();
+        if (Array.isArray(data.reminders)) {
+          data.reminders.forEach((msg) => {
+            addMessage("assistant", msg);
+            speakInBrowser(msg);
+          });
+        }
+      } catch (_) {
+        // Ignore transient polling errors
+      }
+    }, 3000);
+  </script>
+</body>
+</html>

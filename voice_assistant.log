@@ -1,0 +1,336 @@
+2026-12-20 15:42:34,441 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:03:46,611 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:03:57,616 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:04:00,821 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:04:15,261 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:04:18,234 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:04:36,609 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:11:20,375 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:11:26,698 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:11:31,860 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:11:35,070 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:11:39,578 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:11:42,520 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:11:45,565 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:01,721 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:05,389 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:08,316 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:10,669 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:17,926 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:22,539 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:27,259 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:28,427 | ERROR | voice_assistant | Microphone recording error: 'NoneType' object has no attribute 'close'
+2026-12-20 16:12:31,832 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:34,336 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:42,072 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:44,996 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:51,275 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:12:54,379 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:01,372 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:04,774 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:10,220 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:13,023 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:15,682 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:19,902 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:27,401 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:31,047 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:34,006 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:37,421 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:40,341 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:43,516 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:47,658 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:56,129 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:13:59,109 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:07,576 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:10,778 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:14,024 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:18,119 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:21,473 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:24,188 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:27,832 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:31,142 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:33,968 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:49,389 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:52,477 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:56,532 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:14:59,201 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:02,532 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:09,533 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:12,410 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:15,106 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:15,745 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:15:43,109 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:55,983 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:15:59,255 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:02,182 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:04,933 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:07,979 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:13,328 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:16,260 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:19,649 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:16:20,768 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:41:26,885 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:41:30,597 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:41:33,381 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:41:36,209 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:41:38,664 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:41:41,567 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:55:42,656 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:55:45,883 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:55:51,825 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:56:09,797 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:56:38,557 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:56:42,960 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:56:45,877 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:06,903 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:10,775 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:14,086 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:16,685 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:20,012 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:27,757 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 16:57:39,554 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:42,028 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:45,148 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:56,251 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:57:59,169 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:58:18,219 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:58:56,448 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:02,702 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:18,175 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:21,157 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:26,636 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:36,441 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:39,893 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:43,095 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:47,669 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:52,754 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:56,060 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 16:59:59,442 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:02,539 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:05,941 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:10,940 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:13,880 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:24,688 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:27,172 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:34,930 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:37,391 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:40,470 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:43,852 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:46,998 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:53,979 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:56,290 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:00:59,400 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:02,707 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:06,553 | ERROR | voice_assistant | Microphone recording error: 'NoneType' object has no attribute 'close'
+2026-12-20 17:01:09,319 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:12,260 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:15,254 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:24,133 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:27,478 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:35,385 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:38,663 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:43,515 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:45,913 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:01:55,698 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:00,567 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:07,126 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 17:02:18,541 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:23,198 | ERROR | voice_assistant | Microphone recording error: 'NoneType' object has no attribute 'close'
+2026-12-20 17:02:23,350 | ERROR | voice_assistant | Microphone recording error: 'NoneType' object has no attribute 'close'
+2026-12-20 17:02:23,502 | ERROR | voice_assistant | Microphone recording error: 'NoneType' object has no attribute 'close'
+2026-12-20 17:02:26,389 | ERROR | voice_assistant | Microphone recording error: 'NoneType' object has no attribute 'close'
+2026-12-20 17:02:33,860 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:36,557 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:41,274 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:44,830 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:48,725 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:53,968 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:02:57,831 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:03:00,423 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:03:03,436 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:03:06,618 | INFO | voice_assistant | Voice assistant shut down cleanly.
+2026-12-20 17:03:13,571 | INFO | voice_assistant | WebUI: "GET / HTTP/1.1" 200 -
+2026-12-20 17:03:13,642 | INFO | voice_assistant | WebUI: "GET /style.css HTTP/1.1" 200 -
+2026-12-20 17:03:13,706 | INFO | voice_assistant | WebUI: code 404, message Not found
+2026-12-20 17:03:13,706 | INFO | voice_assistant | WebUI: "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-20 17:03:16,663 | INFO | voice_assistant | WebUI: "GET / HTTP/1.1" 200 -
+2026-12-20 17:03:16,673 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:16,687 | INFO | voice_assistant | WebUI: "GET /style.css HTTP/1.1" 200 -
+2026-12-20 17:03:16,746 | INFO | voice_assistant | WebUI: code 404, message Not found
+2026-12-20 17:03:16,746 | INFO | voice_assistant | WebUI: "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-20 17:03:19,669 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:19,789 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:22,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:22,796 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:25,718 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:25,780 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:28,702 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:28,774 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:31,705 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:31,781 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:34,719 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:34,781 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:37,709 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:37,778 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:40,711 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:40,788 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:43,723 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:43,784 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:46,705 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:46,777 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:49,716 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:49,783 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:52,708 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:52,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:55,715 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:55,782 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:58,717 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:03:58,778 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:01,701 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:01,782 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:04,709 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:04,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:05,664 | INFO | voice_assistant | WebUI: "POST /api/command HTTP/1.1" 200 -
+2026-12-20 17:04:07,705 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:07,773 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:10,717 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:10,782 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:13,707 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:13,785 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:16,706 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:16,779 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:19,727 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:19,781 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:22,712 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:25,726 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:28,720 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:31,714 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:34,705 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:37,710 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:40,712 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:43,778 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:46,775 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:49,777 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:52,792 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:54,779 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:04:55,792 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:22,383 | INFO | voice_assistant | WebUI: "GET / HTTP/1.1" 200 -
+2026-12-20 17:08:22,413 | INFO | voice_assistant | WebUI: "GET /style.css HTTP/1.1" 200 -
+2026-12-20 17:08:25,421 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:27,988 | INFO | voice_assistant | WebUI: "POST /api/listen HTTP/1.1" 200 -
+2026-12-20 17:08:28,434 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:31,427 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:34,424 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:35,724 | INFO | voice_assistant | WebUI: "POST /api/listen HTTP/1.1" 200 -
+2026-12-20 17:08:37,433 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:40,429 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:42,687 | INFO | voice_assistant | WebUI: "POST /api/listen HTTP/1.1" 200 -
+2026-12-20 17:08:43,440 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:46,442 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:49,428 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:52,443 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:54,791 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:55,421 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:08:58,429 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:01,426 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:02,329 | INFO | voice_assistant | Speech could not be understood.
+2026-12-20 17:09:02,329 | INFO | voice_assistant | WebUI: "POST /api/listen HTTP/1.1" 200 -
+2026-12-20 17:09:04,420 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:07,421 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:09,346 | INFO | voice_assistant | WebUI: "POST /api/listen HTTP/1.1" 200 -
+2026-12-20 17:09:10,431 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:13,434 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:16,426 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:19,425 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:22,428 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:25,429 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:28,436 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:31,440 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:34,437 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:37,431 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:40,419 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:43,434 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:46,425 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:49,429 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:52,433 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:54,786 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:55,435 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:09:58,438 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:01,440 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:04,435 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:07,421 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:10,438 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:13,438 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:16,428 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:19,428 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:22,426 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:25,439 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:28,445 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:31,433 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:34,441 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:37,426 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:40,432 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:43,441 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:46,435 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:49,432 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:52,434 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:54,775 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:55,439 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:10:58,434 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:01,442 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:04,427 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:07,440 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:10,430 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:13,440 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:16,422 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:19,434 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:22,422 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:25,429 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:28,431 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:31,435 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:34,424 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:37,774 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:40,422 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:43,789 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:46,784 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:49,785 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:52,777 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:54,784 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:55,790 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:11:58,433 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:01,785 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:04,785 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:07,792 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:10,788 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:13,790 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:16,783 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:19,784 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:22,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:25,781 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:28,788 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:31,792 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:34,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:37,779 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:40,782 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:43,791 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:46,792 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:49,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:52,785 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:54,777 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:55,790 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:12:58,782 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:13:54,775 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:13:54,775 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:14:54,774 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:14:54,787 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:15:54,781 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:15:54,782 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:16:54,794 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:16:54,794 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:17:49,531 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:17:50,605 | INFO | voice_assistant | WebUI: "GET / HTTP/1.1" 200 -
+2026-12-20 17:17:50,625 | INFO | voice_assistant | WebUI: "GET /style.css HTTP/1.1" 200 -
+2026-12-20 17:17:51,901 | INFO | voice_assistant | WebUI: "GET / HTTP/1.1" 200 -
+2026-12-20 17:17:51,920 | INFO | voice_assistant | WebUI: "GET /style.css HTTP/1.1" 200 -
+2026-12-20 17:17:54,775 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -
+2026-12-20 17:17:54,927 | INFO | voice_assistant | WebUI: "GET /api/due_reminders HTTP/1.1" 200 -

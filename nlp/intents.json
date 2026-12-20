@@ -1,0 +1,143 @@
+{
+  "time": [
+    "what time is it",
+    "tell me the time",
+    "what is the current time",
+    "can you tell me the time",
+    "do you know what time it is",
+    "what is the time right now",
+    "check the time",
+    "current time please"
+  ],
+  "date": [
+    "what is the date today",
+    "what date is it",
+    "tell me today's date",
+    "what day is it today",
+    "which day of the week is it",
+    "what is today's date",
+    "can you tell me the date",
+    "check today's date"
+  ],
+  "weather": [
+    "what is the weather",
+    "how is the weather today",
+    "what is the weather in london",
+    "check the weather for paris",
+    "tell me the weather forecast",
+    "is it raining outside",
+    "what is the temperature in tokyo",
+    "weather report for new york",
+    "how hot is it today"
+  ],
+  "note_add": [
+    "take a note",
+    "take a note buy milk",
+    "add a note call the dentist",
+    "write down a note",
+    "save a note finish homework",
+    "make a note about the meeting",
+    "remember this note",
+    "create a new note"
+  ],
+  "note_list": [
+    "read my notes",
+    "show my notes",
+    "list all my notes",
+    "what are my notes",
+    "check my notes",
+    "do i have any notes",
+    "open my notes",
+    "tell me my saved notes"
+  ],
+  "note_delete": [
+    "delete my notes",
+    "clear all my notes",
+    "remove my notes",
+    "erase all notes",
+    "delete all saved notes",
+    "wipe my notes",
+    "clean up my notes",
+    "clear the notes list"
+  ],
+  "reminder_add": [
+    "remind me to drink water in 10 minutes",
+    "set a reminder to call mom in 5 minutes",
+    "remind me in 15 minutes to check the oven",
+    "create a reminder to stretch in 30 minutes",
+    "set a timer reminder for 2 minutes",
+    "remind me to take medicine in 1 hour",
+    "add a reminder for 20 minutes",
+    "can you remind me to send the email in 5 minutes"
+  ],
+  "reminder_list": [
+    "list my reminders",
+    "what are my reminders",
+    "show my active reminders",
+    "do i have any reminders",
+    "check my reminders",
+    "read my reminders",
+    "tell me my upcoming reminders",
+    "any reminders set"
+  ],
+  "open_app": [
+    "open chrome",
+    "launch notepad",
+    "start calculator",
+    "open youtube",
+    "open google",
+    "launch browser",
+    "open github",
+    "start terminal"
+  ],
+  "web_search": [
+    "search for python tutorials",
+    "google how to make pasta",
+    "search the web for weather api",
+    "look up machine learning basics",
+    "find information about raspberry pi",
+    "search online for best books",
+    "google search python decorators",
+    "search for restaurants near me"
+  ],
+  "greeting": [
+    "hello",
+    "hi there",
+    "hey assistant",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "how are you",
+    "nice to meet you"
+  ],
+  "identity": [
+    "who are you",
+    "what is your name",
+    "what can you do",
+    "tell me about yourself",
+    "are you a robot",
+    "how do you work",
+    "what are your features",
+    "introduce yourself"
+  ],
+  "joke": [
+    "tell me a joke",
+    "make me laugh",
+    "say something funny",
+    "do you know any jokes",
+    "give me a programming joke",
+    "tell another joke",
+    "i want to hear a joke",
+    "cheer me up with a joke"
+  ],
+  "stop": [
+    "stop",
+    "exit",
+    "quit",
+    "goodbye",
+    "bye",
+    "shut down",
+    "turn off",
+    "see you later"
+  ]
+}
